@@ -22,4 +22,4 @@ Completed Python Full Stack Development Internship at Pentagon Space, Bangalore.
 - Retrieval-Augmented Generation (RAG)
 
 ### 📫 Connect with Me
-- GitHub: 
+- GitHub: https://github.com/sinch-git
